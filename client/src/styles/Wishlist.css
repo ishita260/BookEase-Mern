@@ -1,0 +1,133 @@
+.wishlist-page{
+
+    min-height:100vh;
+
+    background:#adcca3ad;
+
+    padding:40px 70px;
+}
+
+.back-btn{
+
+    border:none;
+
+    background:#507050;
+
+    color:white;
+
+    padding:10px 22px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    margin-bottom:25px;
+
+    transition:.3s;
+}
+
+.back-btn:hover{
+
+    background:#3d5a40;
+}
+
+.wishlist-page h1{
+
+    text-align:center;
+
+    font-size:55px;
+
+    color:#3d5a40;
+
+    font-family:"Cormorant Garamond",serif;
+
+    margin-bottom:10px;
+}
+
+.wishlist-subtitle{
+
+    text-align:center;
+
+    color:#666;
+
+    font-size:18px;
+
+    margin-bottom:45px;
+}
+
+.wishlist-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+
+    gap:35px;
+}
+
+.empty-wishlist{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-top:90px;
+}
+
+.empty-wishlist h2{
+
+    font-size:70px;
+
+    margin-bottom:15px;
+}
+
+.empty-wishlist h3{
+
+    font-size:34px;
+
+    color:#3d5a40;
+
+    margin-bottom:15px;
+
+    font-family:"Cormorant Garamond",serif;
+}
+
+.empty-wishlist p{
+
+    color:#666;
+
+    margin-bottom:30px;
+
+    font-size:17px;
+}
+
+.browse-btn{
+
+    border:none;
+
+    background:#507050;
+
+    color:white;
+
+    padding:14px 32px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+}
+
+.browse-btn:hover{
+
+    background:#3d5a40;
+
+    transform:translateY(-3px);
+}

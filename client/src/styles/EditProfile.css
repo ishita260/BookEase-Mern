@@ -1,0 +1,156 @@
+.edit-profile-page{
+
+    min-height:100vh;
+
+    background:#adcca3ad;
+
+    padding:40px 70px;
+}
+
+/* Back Button */
+
+.back-btn{
+
+    padding:12px 24px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#507050;
+
+    color:white;
+
+    font-size:15px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    margin-bottom:35px;
+}
+
+.back-btn:hover{
+
+    background:#3D5A40;
+}
+
+/* Card */
+
+.edit-card{
+
+    max-width:700px;
+
+    margin:auto;
+
+    background:white;
+
+    padding:45px;
+
+    border-radius:22px;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.08);
+}
+
+.edit-card h1{
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+    color:#3D5A40;
+
+    font-size:50px;
+
+    font-family:"Cormorant Garamond",serif;
+}
+
+/* Form */
+
+.edit-form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+}
+
+.input-group{
+
+    display:flex;
+
+    flex-direction:column;
+}
+
+.input-group label{
+
+    margin-bottom:8px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    color:#507050;
+}
+
+.input-group input,
+.input-group textarea{
+
+    padding:15px;
+
+    border:1px solid #d7d7d7;
+
+    border-radius:12px;
+
+    font-size:15px;
+
+    outline:none;
+
+    transition:.3s;
+
+    font-family:"Poppins",sans-serif;
+}
+
+.input-group textarea{
+
+    resize:none;
+}
+
+.input-group input:focus,
+.input-group textarea:focus{
+
+    border-color:#507050;
+
+    box-shadow:0 0 10px rgba(80,112,80,.18);
+}
+
+/* Save Button */
+
+.save-btn{
+
+    margin-top:15px;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#507050;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.save-btn:hover{
+
+    background:#3D5A40;
+
+    transform:translateY(-3px);
+}

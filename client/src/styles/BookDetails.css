@@ -1,0 +1,246 @@
+/* ==========================
+   BOOK DETAILS PAGE
+========================== */
+
+.book-details-page{
+    min-height:100vh;
+    background:#eef8ee;
+    padding:45px 70px;
+}
+
+/* ==========================
+   BACK BUTTON
+========================== */
+
+.back-btn{
+    padding:12px 24px;
+    border:none;
+    border-radius:12px;
+    background:#507050;
+    color:white;
+    font-size:15px;
+    cursor:pointer;
+    margin-bottom:40px;
+    transition:.3s;
+}
+
+.back-btn:hover{
+    background:#3D5A40;
+}
+
+/* ==========================
+   MAIN CARD
+========================== */
+
+.details-container{
+    display:flex;
+    align-items:flex-start;
+    gap:70px;
+
+    background:white;
+    border-radius:25px;
+
+    padding:45px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+}
+
+/* ==========================
+   LEFT SIDE
+========================== */
+
+.left-panel{
+    width:300px;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    flex-shrink:0;
+}
+
+.details-image{
+    width:270px;
+    border-radius:18px;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.18);
+
+    transition:.3s;
+}
+
+.details-image:hover{
+    transform:translateY(-5px);
+}
+
+.wishlist-btn{
+
+    margin-top:25px;
+
+    width:220px;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#507050;
+
+    color:white;
+
+    font-size:15px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.wishlist-btn:hover{
+
+    background:#3D5A40;
+}
+
+/* ==========================
+   RIGHT SIDE
+========================== */
+
+.right-panel{
+
+    flex:1;
+}
+
+/* Book Name */
+
+.book-title{
+
+    margin:0;
+
+    font-size:52px;
+
+    font-family:"Cormorant Garamond",serif;
+
+    color:#35543B;
+
+    line-height:1.1;
+}
+
+/* Author */
+
+.book-author{
+
+    margin-top:10px;
+
+    margin-bottom:30px;
+
+    color:#777;
+
+    font-size:21px;
+
+    font-weight:500;
+}
+
+/* Book Info */
+
+.info{
+
+    margin:16px 0;
+
+    font-size:18px;
+
+    color:#555;
+}
+
+.info strong{
+
+    color:#35543B;
+
+    display:inline-block;
+
+    width:140px;
+}
+
+/* Summary */
+
+.summary-title{
+
+    margin-top:40px;
+
+    margin-bottom:18px;
+
+    font-size:36px;
+
+    font-family:"Cormorant Garamond",serif;
+
+    color:#35543B;
+}
+
+.summary{
+
+    font-size:17px;
+
+    color:#555;
+
+    line-height:1.9;
+
+    text-align:justify;
+
+    max-width:750px;
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:900px){
+
+    .book-details-page{
+
+        padding:25px;
+    }
+
+    .details-container{
+
+        flex-direction:column;
+
+        align-items:center;
+
+        gap:40px;
+    }
+
+    .left-panel{
+
+        width:100%;
+    }
+
+    .details-image{
+
+        width:220px;
+    }
+
+    .right-panel{
+
+        width:100%;
+    }
+
+    .book-title{
+
+        text-align:center;
+
+        font-size:42px;
+    }
+
+    .book-author{
+
+        text-align:center;
+    }
+
+    .info strong{
+
+        width:120px;
+    }
+
+    .wishlist-btn{
+
+        width:100%;
+    }
+}

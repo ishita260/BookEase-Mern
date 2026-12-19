@@ -1,0 +1,147 @@
+/* Google Font body ke liye */
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Full Page */
+.landing-page {
+    min-height: 100vh;
+    background-color: #615a4613;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Hero Section */
+.hero {
+    width: 85%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* LEFT SIDE */
+
+.left-section {
+    width: 45%;
+}
+
+.left-section h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 5rem;
+    font-weight: 700;
+    color: #3D5A40;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.tagline {
+    font-size: 0.9rem;
+    color: #7C9A6D;
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.left-section p {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 35px;
+}
+
+/* BUTTON */
+
+.signup-btn {
+    background-color: #507050;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 40px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    display: block;
+    margin-bottom: 50px;
+}
+
+.signup-btn:hover {
+    background-color: #3D5A40;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(80,112,80,0.25);
+}
+
+/* SIGN IN */
+
+.signin-text {
+    font-size: 1rem;
+    color: #444;
+}
+
+.signin-btn {
+    background: none;
+    border: none;
+    color: #507050;
+    font-weight: 600;
+    cursor: pointer;
+    margin-left: 5px;
+    font-size: 1rem;
+}
+
+.signin-btn:hover {
+    text-decoration: underline;
+}
+
+/* RIGHT SIDE */
+
+.right-section {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.illustration-box{
+    width:420px;
+    height:420px;
+    background: #507050e4;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.illustration-box img {
+    width: 75%;
+    max-width: 420px;
+    height: auto;
+    object-fit: contain;
+    animation: float 4s ease-in-out infinite;
+}
+@keyframes float {
+
+    0%,100% {
+
+        transform: translateY(0);
+    }
+
+    50% {
+
+        transform: translateY(-12px);
+    }
+}
+@keyframes rotate {
+
+    from {
+
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+
+    to {
+
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}

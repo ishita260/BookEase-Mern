@@ -1,0 +1,208 @@
+
+/* =========================
+   BOOK CARD
+========================= */
+
+.book-card {
+    flex: 0 0 170px;
+    width: 170px;
+    min-width: 170px;
+    max-width: 170px;
+
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+
+    cursor: pointer;
+    position: relative;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(80,112,80,.20);
+}
+
+/* =========================
+   WISHLIST BUTTON
+========================= */
+
+.favorite-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    width: 34px;
+    height: 34px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(255,255,255,.92);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+    z-index: 10;
+
+    transition: .3s;
+}
+
+.favorite-btn:hover {
+    transform: scale(1.12);
+    background: white;
+}
+
+.favorite-btn svg {
+    color: #507050;
+    font-size: 15px;
+    transition: .3s;
+}
+
+/* Active Wishlist */
+
+.favorite-btn.active {
+    background: white;
+}
+
+.favorite-btn.active svg {
+    color: #e63946;
+}
+
+/* =========================
+   BOOK COVER
+========================= */
+
+.book-image {
+    width: 100%;
+    height: 230px;
+
+    object-fit: cover;
+    object-position: center;
+
+    display: block;
+    box-sizing: border-box;
+    flex-shrink: 0;
+
+    transition: transform .4s ease;
+}
+
+/* Hover zoom only on actual images */
+
+img.book-image:hover {
+    transform: scale(1.05);
+}
+
+/* =========================
+   MISSING COVER PLACEHOLDER
+========================= */
+
+.book-image-placeholder {
+    width: 100%;
+    height: 230px;
+    min-height: 230px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    background-color: #eeeae1;
+    color: #3D5A40;
+
+    box-sizing: border-box;
+    text-align: center;
+
+    overflow: hidden;
+}
+
+.book-image-placeholder span {
+    font-size: 42px;
+}
+
+.book-image-placeholder p {
+    font-size: 13px;
+    margin: 0;
+    color: #657365;
+    font-family: "Poppins", sans-serif;
+}
+
+/* =========================
+   BOOK INFORMATION
+========================= */
+
+.book-info {
+    padding: 12px;
+    background: white;
+}
+
+.book-info h3 {
+    margin: 0;
+
+    font-size: 14px;
+    font-family: "Poppins", sans-serif;
+
+    font-weight: 600;
+    color: #2f4f34;
+
+    line-height: 1.4;
+
+    min-height: 39px;
+}
+
+.book-info p {
+    margin: 6px 0 10px;
+
+    font-size: 12px;
+    color: #777;
+
+    font-family: "Poppins", sans-serif;
+}
+
+/* =========================
+   RATING
+========================= */
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    color: #444;
+    font-family: "Poppins", sans-serif;
+}
+
+.star {
+    color: #F4B400;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 500px) {
+
+    .book-card {
+        flex-basis: 150px;
+        width: 150px;
+        min-width: 150px;
+        max-width: 150px;
+    }
+
+    .book-image,
+    .book-image-placeholder {
+        height: 210px;
+        min-height: 210px;
+    }
+}

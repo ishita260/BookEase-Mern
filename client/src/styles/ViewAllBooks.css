@@ -1,0 +1,228 @@
+/* ===========================
+   PAGE
+=========================== */
+
+.view-books-page{
+
+    min-height:100vh;
+
+    padding:50px 70px;
+
+    background:#adcca3ad;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.page-header{
+
+    text-align:center;
+
+    margin-bottom:40px;
+}
+
+.page-header h1{
+
+    font-size:52px;
+
+    color:#3D5A40;
+
+    font-family:"Cormorant Garamond",serif;
+}
+
+.page-header p{
+
+    margin-top:10px;
+
+    color:#666;
+
+    font-size:18px;
+}
+
+/* ===========================
+   SEARCH
+=========================== */
+
+.search-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-bottom:45px;
+}
+
+.search-container input{
+
+    width:520px;
+
+    padding:16px 20px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:white;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    outline:none;
+
+    font-size:15px;
+}
+
+.search-container input:focus{
+
+    box-shadow:0 10px 22px rgba(80,112,80,.18);
+}
+
+/* ===========================
+   GRID
+=========================== */
+
+.books-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fill,minmax(180px,1fr));
+
+    gap:35px;
+
+    justify-items:center;
+}
+
+/* ===========================
+   CARD WRAPPER
+=========================== */
+
+.book-wrapper{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+}
+
+/* ===========================
+   WISHLIST BUTTON
+=========================== */
+
+.book-wrapper .wishlist-btn{
+
+    margin-top:15px;
+
+    width:170px;
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#507050;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:14px;
+
+    transition:.3s;
+}
+
+.book-wrapper .wishlist-btn:hover{
+
+    background:#3D5A40;
+
+    transform:translateY(-3px);
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+    .view-books-page{
+
+        padding:30px;
+    }
+
+    .search-container input{
+
+        width:100%;
+    }
+
+}
+.back-btn{
+
+    margin-bottom:35px;
+
+    padding:12px 22px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#507050;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    transition:.3s;
+}
+
+.back-btn:hover{
+
+    background:#3D5A40;
+}
+
+/* API STATUS */
+
+.api-status {
+    text-align: center;
+    margin: 30px 0;
+    color: #3D5A40;
+    font-size: 16px;
+}
+
+.api-error {
+    text-align: center;
+    margin: 25px 0;
+    color: #a33b3b;
+    font-size: 15px;
+}
+
+/* LOAD MORE */
+
+.load-more-container {
+    display: flex;
+    justify-content: center;
+    margin: 45px 0 20px;
+}
+
+.load-more-btn {
+    padding: 14px 30px;
+    border: none;
+    border-radius: 12px;
+    background: #507050;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.load-more-btn:hover {
+    background: #3D5A40;
+    transform: translateY(-3px);
+}
+
+.load-more-btn:disabled {
+    opacity: .7;
+    cursor: not-allowed;
+}
